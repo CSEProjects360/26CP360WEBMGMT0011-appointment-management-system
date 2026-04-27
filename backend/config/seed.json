@@ -1,0 +1,501 @@
+{
+  "admin": {
+    "email": "admin@example.com",
+    "password": "Admin@123",
+    "displayName": "System Admin",
+    "role": "admin"
+  },
+  "categories": [
+    "Appointment Patients",
+    "Appointment Practitioners",
+    "Appointments",
+    "Appointment Clinical Notes",
+    "Appointment Billing Cases"
+  ],
+  "departments": [
+    "Clinic Admin",
+    "Doctor",
+    "Nurse",
+    "Billing Staff"
+  ],
+  "records": [
+    {
+      "title": "Appointment Lab Test Request",
+      "description": "Patient Code: AP-2026-0001 | Name: Aarav Sharma | Category: Appointment Operations | Owner Name: Aarav Sharma",
+      "status": "Active"
+    },
+    {
+      "title": "Appointment Doctor Follow-up Slot",
+      "description": "Patient Code: AP-2026-0002 | Name: Diya Patel | Category: Appointment Service | Owner Name: Diya Patel",
+      "status": "Pending Review"
+    },
+    {
+      "title": "Appointment Pharmacy Billing File",
+      "description": "Patient Code: AP-2026-0003 | Name: Rohan Mehta | Category: Appointment Review | Owner Name: Rohan Mehta",
+      "status": "Approved"
+    },
+    {
+      "title": "Appointment OPD Patient Case",
+      "description": "Patient Code: AP-2026-0004 | Name: Ananya Rao | Category: Appointment Support | Owner Name: Ananya Rao",
+      "status": "In Progress"
+    },
+    {
+      "title": "Appointment Lab Test Request",
+      "description": "Patient Code: AP-2026-0005 | Name: Kabir Singh | Category: Appointment Operations | Owner Name: Kabir Singh",
+      "status": "Closed"
+    },
+    {
+      "title": "Appointment Doctor Follow-up Slot",
+      "description": "Patient Code: AP-2026-0006 | Name: Isha Nair | Category: Appointment Service | Owner Name: Isha Nair",
+      "status": "Escalated"
+    },
+    {
+      "title": "Appointment Pharmacy Billing File",
+      "description": "Patient Code: AP-2026-0007 | Name: Arjun Verma | Category: Appointment Review | Owner Name: Arjun Verma",
+      "status": "Active"
+    },
+    {
+      "title": "Appointment OPD Patient Case",
+      "description": "Patient Code: AP-2026-0008 | Name: Meera Iyer | Category: Appointment Support | Owner Name: Meera Iyer",
+      "status": "Pending Review"
+    },
+    {
+      "title": "Appointment Lab Test Request",
+      "description": "Patient Code: AP-2026-0009 | Name: Vivaan Joshi | Category: Appointment Operations | Owner Name: Vivaan Joshi",
+      "status": "Approved"
+    },
+    {
+      "title": "Appointment Doctor Follow-up Slot",
+      "description": "Patient Code: AP-2026-0010 | Name: Sara Khan | Category: Appointment Service | Owner Name: Sara Khan",
+      "status": "In Progress"
+    }
+  ],
+  "transactions": [
+    {
+      "type": "Register Patient",
+      "amount": 100,
+      "note": "Register Patient for appointment management with clear steps, ownership, and audit-ready status updates."
+    },
+    {
+      "type": "Schedule Consultation",
+      "amount": 200,
+      "note": "Schedule Consultation for appointment management with clear steps, ownership, and audit-ready status updates."
+    },
+    {
+      "type": "Close Billing Case",
+      "amount": 300,
+      "note": "Close Billing Case for appointment management with clear steps, ownership, and audit-ready status updates."
+    }
+  ],
+  "domainEntities": [
+    {
+      "name": "AppointmentPatient",
+      "plural": "Appointment Patients",
+      "route": "/appointment-patients",
+      "seed": [
+        {
+          "patientCode": "AP-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Appointment Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "patientId": "AP-2026-0001",
+          "age": "Northstar Operations Appointment Patient 1",
+          "bloodGroup": "B+",
+          "title": "Appointment Lab Test Request"
+        },
+        {
+          "patientCode": "AP-2026-0002",
+          "name": "Diya Patel",
+          "category": "Appointment Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "patientId": "AP-2026-0002",
+          "age": "Greenfield Services Appointment Patient 2",
+          "bloodGroup": "O+",
+          "title": "Appointment Doctor Follow-up Slot"
+        },
+        {
+          "patientCode": "AP-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Appointment Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "patientId": "AP-2026-0003",
+          "age": "BluePeak Solutions Appointment Patient 3",
+          "bloodGroup": "AB+",
+          "title": "Appointment Pharmacy Billing File"
+        },
+        {
+          "patientCode": "AP-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Appointment Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "patientId": "AP-2026-0004",
+          "age": "MetroCare Group Appointment Patient 4",
+          "bloodGroup": "A+",
+          "title": "Appointment OPD Patient Case"
+        },
+        {
+          "patientCode": "AP-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Appointment Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "patientId": "AP-2026-0005",
+          "age": "Sunrise Associates Appointment Patient 5",
+          "bloodGroup": "B+",
+          "title": "Appointment Lab Test Request"
+        },
+        {
+          "patientCode": "AP-2026-0006",
+          "name": "Isha Nair",
+          "category": "Appointment Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "patientId": "AP-2026-0006",
+          "age": "Vertex Admin Office Appointment Patient 6",
+          "bloodGroup": "O+",
+          "title": "Appointment Doctor Follow-up Slot"
+        },
+        {
+          "patientCode": "AP-2026-0007",
+          "name": "Arjun Verma",
+          "category": "Appointment Review",
+          "ownerName": "Arjun Verma",
+          "status": "Active",
+          "patientId": "AP-2026-0007",
+          "age": "PrimeWorks Hub Appointment Patient 7",
+          "bloodGroup": "AB+",
+          "title": "Appointment Pharmacy Billing File"
+        },
+        {
+          "patientCode": "AP-2026-0008",
+          "name": "Meera Iyer",
+          "category": "Appointment Support",
+          "ownerName": "Meera Iyer",
+          "status": "Pending Review",
+          "patientId": "AP-2026-0008",
+          "age": "SilverLine Center Appointment Patient 8",
+          "bloodGroup": "A+",
+          "title": "Appointment OPD Patient Case"
+        },
+        {
+          "patientCode": "AP-2026-0009",
+          "name": "Vivaan Joshi",
+          "category": "Appointment Operations",
+          "ownerName": "Vivaan Joshi",
+          "status": "Approved",
+          "patientId": "AP-2026-0009",
+          "age": "NovaLink Services Appointment Patient 9",
+          "bloodGroup": "B+",
+          "title": "Appointment Lab Test Request"
+        },
+        {
+          "patientCode": "AP-2026-0010",
+          "name": "Sara Khan",
+          "category": "Appointment Service",
+          "ownerName": "Sara Khan",
+          "status": "In Progress",
+          "patientId": "AP-2026-0010",
+          "age": "CedarPoint Unit Appointment Patient 10",
+          "bloodGroup": "O+",
+          "title": "Appointment Doctor Follow-up Slot"
+        }
+      ]
+    },
+    {
+      "name": "AppointmentPractitioner",
+      "plural": "Appointment Practitioners",
+      "route": "/appointment-practitioners",
+      "seed": [
+        {
+          "practitionerCode": "AP-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Appointment Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "doctorId": "AP-2026-0001",
+          "specialization": "Orthopedics",
+          "availability": "Active",
+          "title": "Appointment Lab Test Request"
+        },
+        {
+          "practitionerCode": "AP-2026-0002",
+          "name": "Diya Patel",
+          "category": "Appointment Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "doctorId": "AP-2026-0002",
+          "specialization": "Pediatrics",
+          "availability": "Pending Review",
+          "title": "Appointment Doctor Follow-up Slot"
+        },
+        {
+          "practitionerCode": "AP-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Appointment Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "doctorId": "AP-2026-0003",
+          "specialization": "General Medicine",
+          "availability": "Approved",
+          "title": "Appointment Pharmacy Billing File"
+        },
+        {
+          "practitionerCode": "AP-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Appointment Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "doctorId": "AP-2026-0004",
+          "specialization": "Cardiology",
+          "availability": "In Progress",
+          "title": "Appointment OPD Patient Case"
+        },
+        {
+          "practitionerCode": "AP-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Appointment Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "doctorId": "AP-2026-0005",
+          "specialization": "Orthopedics",
+          "availability": "Closed",
+          "title": "Appointment Lab Test Request"
+        },
+        {
+          "practitionerCode": "AP-2026-0006",
+          "name": "Isha Nair",
+          "category": "Appointment Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "doctorId": "AP-2026-0006",
+          "specialization": "Pediatrics",
+          "availability": "Escalated",
+          "title": "Appointment Doctor Follow-up Slot"
+        }
+      ]
+    },
+    {
+      "name": "Appointment",
+      "plural": "Appointments",
+      "route": "/appointment-appointments",
+      "seed": [
+        {
+          "appointmentCode": "A-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Appointments Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "appointmentNo": "A-2026-0001",
+          "appointmentDate": "2026-05-01",
+          "visitType": "Appointments Operations",
+          "title": "Appointment Lab Test Request"
+        },
+        {
+          "appointmentCode": "A-2026-0002",
+          "name": "Diya Patel",
+          "category": "Appointments Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "appointmentNo": "A-2026-0002",
+          "appointmentDate": "2026-05-02",
+          "visitType": "Appointments Service",
+          "title": "Appointment Doctor Follow-up Slot"
+        },
+        {
+          "appointmentCode": "A-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Appointments Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "appointmentNo": "A-2026-0003",
+          "appointmentDate": "2026-05-03",
+          "visitType": "Appointments Review",
+          "title": "Appointment Pharmacy Billing File"
+        },
+        {
+          "appointmentCode": "A-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Appointments Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "appointmentNo": "A-2026-0004",
+          "appointmentDate": "2026-05-04",
+          "visitType": "Appointments Support",
+          "title": "Appointment OPD Patient Case"
+        },
+        {
+          "appointmentCode": "A-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Appointments Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "appointmentNo": "A-2026-0005",
+          "appointmentDate": "2026-05-05",
+          "visitType": "Appointments Operations",
+          "title": "Appointment Lab Test Request"
+        },
+        {
+          "appointmentCode": "A-2026-0006",
+          "name": "Isha Nair",
+          "category": "Appointments Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "appointmentNo": "A-2026-0006",
+          "appointmentDate": "2026-05-06",
+          "visitType": "Appointments Service",
+          "title": "Appointment Doctor Follow-up Slot"
+        }
+      ]
+    },
+    {
+      "name": "AppointmentClinicalNote",
+      "plural": "Appointment Clinical Notes",
+      "route": "/appointment-clinical-notes",
+      "seed": [
+        {
+          "clinicalNoteCode": "ACN-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Appointment Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "noteNo": "ACN-2026-0001",
+          "diagnosis": "Northstar Operations Appointment Clinical Note 1",
+          "medicine": "Appointment Management entry handled by Aarav Sharma at Northstar Operations, Pune. Current status: Active.",
+          "title": "Appointment Lab Test Request"
+        },
+        {
+          "clinicalNoteCode": "ACN-2026-0002",
+          "name": "Diya Patel",
+          "category": "Appointment Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "noteNo": "ACN-2026-0002",
+          "diagnosis": "Greenfield Services Appointment Clinical Note 2",
+          "medicine": "Appointment Management entry handled by Diya Patel at Greenfield Services, Mumbai. Current status: Pending Review.",
+          "title": "Appointment Doctor Follow-up Slot"
+        },
+        {
+          "clinicalNoteCode": "ACN-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Appointment Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "noteNo": "ACN-2026-0003",
+          "diagnosis": "BluePeak Solutions Appointment Clinical Note 3",
+          "medicine": "Appointment Management entry handled by Rohan Mehta at BluePeak Solutions, Bengaluru. Current status: Approved.",
+          "title": "Appointment Pharmacy Billing File"
+        },
+        {
+          "clinicalNoteCode": "ACN-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Appointment Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "noteNo": "ACN-2026-0004",
+          "diagnosis": "MetroCare Group Appointment Clinical Note 4",
+          "medicine": "Appointment Management entry handled by Ananya Rao at MetroCare Group, Hyderabad. Current status: In Progress.",
+          "title": "Appointment OPD Patient Case"
+        },
+        {
+          "clinicalNoteCode": "ACN-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Appointment Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "noteNo": "ACN-2026-0005",
+          "diagnosis": "Sunrise Associates Appointment Clinical Note 5",
+          "medicine": "Appointment Management entry handled by Kabir Singh at Sunrise Associates, Ahmedabad. Current status: Closed.",
+          "title": "Appointment Lab Test Request"
+        },
+        {
+          "clinicalNoteCode": "ACN-2026-0006",
+          "name": "Isha Nair",
+          "category": "Appointment Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "noteNo": "ACN-2026-0006",
+          "diagnosis": "Vertex Admin Office Appointment Clinical Note 6",
+          "medicine": "Appointment Management entry handled by Isha Nair at Vertex Admin Office, Jaipur. Current status: Escalated.",
+          "title": "Appointment Doctor Follow-up Slot"
+        }
+      ]
+    },
+    {
+      "name": "AppointmentBillingCase",
+      "plural": "Appointment Billing Cases",
+      "route": "/appointment-billing-cases",
+      "seed": [
+        {
+          "billingCaseCode": "ABC-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Appointment Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "billNo": "ABC-2026-0001",
+          "amount": 1250,
+          "paymentStatus": "Active",
+          "title": "Appointment Lab Test Request"
+        },
+        {
+          "billingCaseCode": "ABC-2026-0002",
+          "name": "Diya Patel",
+          "category": "Appointment Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "billNo": "ABC-2026-0002",
+          "amount": 2500,
+          "paymentStatus": "Pending Review",
+          "title": "Appointment Doctor Follow-up Slot"
+        },
+        {
+          "billingCaseCode": "ABC-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Appointment Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "billNo": "ABC-2026-0003",
+          "amount": 3750,
+          "paymentStatus": "Approved",
+          "title": "Appointment Pharmacy Billing File"
+        },
+        {
+          "billingCaseCode": "ABC-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Appointment Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "billNo": "ABC-2026-0004",
+          "amount": 5000,
+          "paymentStatus": "In Progress",
+          "title": "Appointment OPD Patient Case"
+        },
+        {
+          "billingCaseCode": "ABC-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Appointment Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "billNo": "ABC-2026-0005",
+          "amount": 6250,
+          "paymentStatus": "Closed",
+          "title": "Appointment Lab Test Request"
+        },
+        {
+          "billingCaseCode": "ABC-2026-0006",
+          "name": "Isha Nair",
+          "category": "Appointment Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "billNo": "ABC-2026-0006",
+          "amount": 7500,
+          "paymentStatus": "Escalated",
+          "title": "Appointment Doctor Follow-up Slot"
+        }
+      ]
+    }
+  ]
+}

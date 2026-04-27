@@ -1,0 +1,10 @@
+{
+  "name": "appointment-management-system-backend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "python3 -m compileall app",
+    "db:migrate": "python3 -m app.tasks migrate",
+    "db:seed": "python3 -m app.tasks seed"
+  }
+}

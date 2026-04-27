@@ -1,0 +1,6 @@
+__pycache__
+*.pyc
+.pytest_cache
+.npm-cache
+node_modules
+data
